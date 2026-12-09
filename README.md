@@ -1,25 +1,32 @@
-# Hi, I'm kurimob-cmd 👋
+[日本語](README.md) | [English](README.en.md)
 
-I build small browser-only apps and write about project management.
+# kurimob-cmd です 👋
 
-## Apps (all free, no sign-up, runs in your browser)
+ブラウザだけで動く小さなアプリを作って、プロジェクト管理のやり方を書き直しています。
 
-| App | What it does |
+## アプリ（全部無料・登録不要・ブラウザだけ）
+
+| アプリ | 内容 |
 | --- | --- |
-| [KanjiMaster](https://kurimob-cmd.github.io/KanjiMaster/) | Kanji reading practice for grades 1–6 with forgetting-curve SRS |
-| [CalcMaster](https://kurimob-cmd.github.io/CalcMaster/) | Arithmetic game for kids, grades 0–6 |
-| [TimeTrial](https://kurimob-cmd.github.io/TimeTrial/) | Timer & records for commercial drill books |
-| [HouseholdBudget](https://kurimob-cmd.github.io/HouseholdBudget/) | Household budget with CSV export/import |
-| [FleaMarketLedger](https://kurimob-cmd.github.io/FleaMarketLedger/) | Flea-market sales & profit ledger |
-| [MedicalExpenseLedger](https://kurimob-cmd.github.io/MedicalExpenseLedger/) | Medical expense ledger for Japan's tax deduction |
-| [DontPushTheButton](https://kurimob-cmd.github.io/DontPushTheButton/) | Don't push the button — a 100-step joke game |
+| [かんじマスター](https://kurimob-cmd.github.io/KanjiMaster/) | 小学1〜6年の漢字読み練習。忘却曲線に沿った復習（SRS）付き |
+| [けいさんマスター](https://kurimob-cmd.github.io/CalcMaster/) | 0〜6年生向け計算ゲーム |
+| [ポケットペット](https://kurimob-cmd.github.io/PocketPet/) | 卵から育てる育成ペット。QRコードで交流・交配、ごはんはドリルの星で買える |
+| [こえへんマスター](https://kurimob-cmd.github.io/VoiceChanger/) | 3秒録音して10種のフィルタで声を変える。声をURLに埋め込んで共有できる |
+| [料理の工程タイマー](https://kurimob-cmd.github.io/Timer/) | 強火◯分→弱火◯分→蒸らし、料理の工程を順番にタイマーで回す |
+| [タイムトライアル](https://kurimob-cmd.github.io/TimeTrial/) | 百マス計算など市販ドリルのタイム記録と比較 |
+| [家計簿](https://kurimob-cmd.github.io/HouseholdBudget/) | 登録不要の家計簿。CSV書き出し・取り込み付き |
+| [フリマ台帳](https://kurimob-cmd.github.io/FleaMarketLedger/) | メルカリ等の手数料・利益を自動計算 |
+| [医療費台帳](https://kurimob-cmd.github.io/MedicalExpenseLedger/) | 医療費控除の明細書に合わせた集計 |
+| [絶対に押すなボタン](https://kurimob-cmd.github.io/DontPushTheButton/) | 100回分の台本があるジョークゲーム |
 
-## Bucket-style project management
+データは全部、自分の端末の中だけに保存されます。
 
-[BucketProjManager](https://github.com/kurimob-cmd/BucketProjManager) — 1 day = 1 bucket = 6 hours. Tasks split to ≤1 bucket, estimated at three points, uncertain work budget-capped as LOE, EVM included. The method is explained in Japanese on Zenn.
+## バケット式プロジェクト管理
 
-## Writing
+[BucketProjManager](https://github.com/kurimob-cmd/BucketProjManager) — 1日＝1バケット＝6時間。作業は最大1バケットまで分割し、見積もりは3点（事前・着手直前・実績）で記録。不確実な作業は見積もらず予算で管理し、EVMも計算します。考え方はZennで連載中です。
 
-- Zenn (project management, in Japanese): https://zenn.dev/kuri_cmd
-- note (parenting & home learning, in Japanese): https://note.com/lucid_heron654
-- X: https://x.com/NipponTimePrtcl
+## 書いているもの
+
+- Zenn（プロジェクト管理）：https://zenn.dev/kuri_cmd
+- note（プロマネ極意・子育て・家庭学習）：https://note.com/lucid_heron654
+- X：https://x.com/NipponTimePrtcl
