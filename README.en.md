@@ -25,6 +25,7 @@ I build small browser-only apps and write about project management.
 | [Ukiyo-e Camera](https://kurimob-cmd.github.io/UkiyoeCam/) | Your photo, but it's 1831. Woodblock print filter, shareable by URL |
 | [Samurai Name Certificate](https://kurimob-cmd.github.io/SamuraiCertificate/) | Your name as kanji, crest and warrior title on an official-looking certificate |
 | [Wagara Maker](https://kurimob-cmd.github.io/WagaraMaker/) | Seamless traditional Japanese patterns — tile PNG, wallpaper and CSS export |
+| [Wairo Maker](https://kurimob-cmd.github.io/WairoMaker/) | Palettes from 60 traditional Japanese colors — CSS variables, contrast check, palette cards |
 
 All data stays on your own device.
 
