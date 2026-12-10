@@ -22,6 +22,7 @@ I build small browser-only apps and write about project management.
 | [Game Boy Camera](https://kurimob-cmd.github.io/GameboyCum/) | 128x112, 4 shades, Bayer dithering retro camera. Photos shareable inside the URL |
 | [Chiptune Maker](https://kurimob-cmd.github.io/ChiptuneMaker/) | 16-step 8-bit loop maker. The whole song fits in an 84-character URL |
 | [Hanko & Kamon Maker](https://kurimob-cmd.github.io/KamonMaker/) | Your name as ateji kanji inside a Japanese family crest. Emma → 恵真 |
+| [Ukiyo-e Camera](https://kurimob-cmd.github.io/UkiyoeCam/) | Your photo, but it's 1831. Woodblock print filter, shareable by URL |
 
 All data stays on your own device.
 

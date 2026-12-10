@@ -22,6 +22,7 @@
 | [ゲームボーイ風カメラ](https://kurimob-cmd.github.io/GameboyCum/) | 128×112・4階調・網点ディザリングのレトロカメラ。写真をURLに埋め込んで共有できる |
 | [チップチューン作曲マシン](https://kurimob-cmd.github.io/ChiptuneMaker/) | 16ステップの8bitループ作曲。曲全体が84文字のURLに入る |
 | [印鑑・家紋メーカー](https://kurimob-cmd.github.io/KamonMaker/) | 名前を当て字漢字にして家紋にする。Emma→恵真 |
+| [浮世絵カメラ](https://kurimob-cmd.github.io/UkiyoeCam/) | 写真を木版画風に変換。版画がURLに入って共有できる |
 
 データは全部、自分の端末の中だけに保存されます。
 
