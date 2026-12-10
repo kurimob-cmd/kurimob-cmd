@@ -25,6 +25,7 @@
 | [浮世絵カメラ](https://kurimob-cmd.github.io/UkiyoeCam/) | 写真を木版画風に変換。版画がURLに入って共有できる |
 | [侍名証明書メーカー](https://kurimob-cmd.github.io/SamuraiCertificate/) | 名前から漢字・家紋・称号入りの証明書を発行。同じ名前は同じ結果 |
 | [基本情報 過去問トレーニング](https://kurimob-cmd.github.io/KihonJohoQuiz/) | 科目A対策。電卓付き・忘却曲線で復習・解説付き |
+| [和柄メーカー](https://kurimob-cmd.github.io/WagaraMaker/) | 青海波・麻の葉など和柄12種をシームレスパターンで生成。タイル・壁紙・CSS書き出し |
 
 データは全部、自分の端末の中だけに保存されます。
 
