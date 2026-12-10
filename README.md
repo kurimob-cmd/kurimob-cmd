@@ -18,6 +18,8 @@
 | [フリマ台帳](https://kurimob-cmd.github.io/FleaMarketLedger/) | メルカリ等の手数料・利益を自動計算 |
 | [医療費台帳](https://kurimob-cmd.github.io/MedicalExpenseLedger/) | 医療費控除の明細書に合わせた集計 |
 | [絶対に押すなボタン](https://kurimob-cmd.github.io/DontPushTheButton/) | 100回分の台本があるジョークゲーム |
+| [ビンゴギャラクシー](https://kurimob-cmd.github.io/BingoGalaxy/) | セガのメダルゲーム「BINGO GALAXY」のファンメイド・ブラウザ再現 |
+| [ゲームボーイ風カメラ](https://kurimob-cmd.github.io/GameboyCum/) | 128×112・4階調・網点ディザリングのレトロカメラ。写真をURLに埋め込んで共有できる |
 
 データは全部、自分の端末の中だけに保存されます。
 
@@ -29,4 +31,5 @@
 
 - Zenn（プロジェクト管理）：https://zenn.dev/kuri_cmd
 - note（プロマネ極意・子育て・家庭学習）：https://note.com/lucid_heron654
+- Qiita：https://qiita.com/kuri-cmd
 - X：https://x.com/NipponTimePrtcl

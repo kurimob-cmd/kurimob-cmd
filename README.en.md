@@ -18,6 +18,8 @@ I build small browser-only apps and write about project management.
 | [FleaMarketLedger](https://kurimob-cmd.github.io/FleaMarketLedger/) | Flea-market sales & profit ledger |
 | [MedicalExpenseLedger](https://kurimob-cmd.github.io/MedicalExpenseLedger/) | Medical expense ledger for Japan's tax deduction |
 | [DontPushTheButton](https://kurimob-cmd.github.io/DontPushTheButton/) | Don't push the button — a 100-step joke game |
+| [BingoGalaxy](https://kurimob-cmd.github.io/BingoGalaxy/) | Fan-made browser recreation of SEGA's medal game BINGO GALAXY |
+| [Game Boy Camera](https://kurimob-cmd.github.io/GameboyCum/) | 128x112, 4 shades, Bayer dithering retro camera. Photos shareable inside the URL |
 
 All data stays on your own device.
 
@@ -29,4 +31,5 @@ All data stays on your own device.
 
 - Zenn (project management, in Japanese): https://zenn.dev/kuri_cmd
 - note (project management, parenting & home learning, in Japanese): https://note.com/lucid_heron654
+- Qiita: https://qiita.com/kuri-cmd
 - X: https://x.com/NipponTimePrtcl
