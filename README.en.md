@@ -20,6 +20,7 @@ I build small browser-only apps and write about project management.
 | [DontPushTheButton](https://kurimob-cmd.github.io/DontPushTheButton/) | Don't push the button — a 100-step joke game |
 | [BingoGalaxy](https://kurimob-cmd.github.io/BingoGalaxy/) | Fan-made browser recreation of SEGA's medal game BINGO GALAXY |
 | [Game Boy Camera](https://kurimob-cmd.github.io/GameboyCum/) | 128x112, 4 shades, Bayer dithering retro camera. Photos shareable inside the URL |
+| [Chiptune Maker](https://kurimob-cmd.github.io/ChiptuneMaker/) | 16-step 8-bit loop maker. The whole song fits in an 84-character URL |
 
 All data stays on your own device.
 
