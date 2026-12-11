@@ -36,6 +36,7 @@
 | [家計簿](https://kurimob-cmd.github.io/HouseholdBudget/) | 登録不要の家計簿。CSV書き出し・取り込み付き |
 | [フリマ台帳](https://kurimob-cmd.github.io/FleaMarketLedger/) | メルカリ等の手数料・利益を自動計算 |
 | [医療費台帳](https://kurimob-cmd.github.io/MedicalExpenseLedger/) | 医療費控除の明細書に合わせた集計 |
+| [サブスク棚卸し](https://kurimob-cmd.github.io/SubscLedger/) | サブスクを全部書き出して月額・年額換算。使ってないものは解約候補にして節約額を計算 |
 | [料理の工程タイマー](https://kurimob-cmd.github.io/Timer/) | 強火◯分→弱火◯分→蒸らし、料理の工程を順番にタイマーで回す |
 
 ### 遊び・レトロ

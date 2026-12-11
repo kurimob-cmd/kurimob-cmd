@@ -36,6 +36,7 @@ I build small browser-only apps and write about project management.
 | [HouseholdBudget](https://kurimob-cmd.github.io/HouseholdBudget/) | Household budget with CSV export/import |
 | [FleaMarketLedger](https://kurimob-cmd.github.io/FleaMarketLedger/) | Flea-market sales & profit ledger |
 | [MedicalExpenseLedger](https://kurimob-cmd.github.io/MedicalExpenseLedger/) | Medical expense ledger for Japan's tax deduction |
+| [SubscLedger](https://kurimob-cmd.github.io/SubscLedger/) | Subscription inventory: monthly/yearly totals, unused-service warnings, cancellation savings |
 | [Cooking Process Timer](https://kurimob-cmd.github.io/Timer/) | Step-by-step cooking timer: high heat → low heat → steaming |
 
 ### Play & Retro
