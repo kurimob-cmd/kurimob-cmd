@@ -12,6 +12,7 @@ I build small browser-only apps and write about project management.
 | --- | --- |
 | [Hanko & Kamon Maker](https://kurimob-cmd.github.io/KamonMaker/) | Your name as ateji kanji inside a Japanese family crest. Emma → 恵真 |
 | [Ekiname Maker](https://kurimob-cmd.github.io/EkinameMaker/) | Your family as a Japanese station sign — two parent stations merge into you, then branch out to your kids |
+| [Daruma Maker](https://kurimob-cmd.github.io/DarumaMaker/) | Your name in kanji on a daruma wish doll — one eye for the wish, the second when it comes true |
 | [Omamori Maker](https://kurimob-cmd.github.io/OmamoriMaker/) | Your name in kanji on a Japanese good-luck charm — pick a wish, save as wallpaper |
 | [Samurai Name Certificate](https://kurimob-cmd.github.io/SamuraiCertificate/) | Your name as kanji, crest and warrior title on an official-looking certificate |
 | [Ukiyo-e Camera](https://kurimob-cmd.github.io/UkiyoeCam/) | Your photo, but it's 1831. Woodblock print filter, shareable by URL |

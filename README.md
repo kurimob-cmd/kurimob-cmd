@@ -12,6 +12,7 @@
 | --- | --- |
 | [印鑑・家紋メーカー](https://kurimob-cmd.github.io/KamonMaker/) | 名前を当て字漢字にして家紋にする。Emma→恵真 |
 | [駅名標メーカー](https://kurimob-cmd.github.io/EkinameMaker/) | 家族が路線図になる駅名標。親2駅が合流して自分になり、子どもへ分岐する。壁紙保存・共有リンク |
+| [だるま願いメーカー](https://kurimob-cmd.github.io/DarumaMaker/) | 名前を漢字にしてだるまに。願いを込めて片目、叶ったらもう片目。壁紙保存・共有リンク |
 | [お守りメーカー](https://kurimob-cmd.github.io/OmamoriMaker/) | 名前を漢字にしてお守りに。願い8種、壁紙保存・共有リンク |
 | [侍名証明書メーカー](https://kurimob-cmd.github.io/SamuraiCertificate/) | 名前から漢字・家紋・称号入りの証明書を発行。同じ名前は同じ結果 |
 | [浮世絵カメラ](https://kurimob-cmd.github.io/UkiyoeCam/) | 写真を木版画風に変換。版画がURLに入って共有できる |
