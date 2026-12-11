@@ -29,6 +29,7 @@
 | [和色メーカー](https://kurimob-cmd.github.io/WairoMaker/) | 伝統色60色から配色パレット作成。季節プリセット・CSS変数・コントラストチェック |
 | [和音ミキサー](https://kurimob-cmd.github.io/WaonMixer/) | 雨・蝉・風鈴・寺の鐘・琴を混ぜる和の音風景ミキサー。全てその場で音声合成 |
 | [お守りメーカー](https://kurimob-cmd.github.io/OmamoriMaker/) | 名前を漢字にしてお守りに。願い8種、壁紙保存・共有リンク |
+| [駅名標メーカー](https://kurimob-cmd.github.io/EkinameMaker/) | 家族を駅名標に。自分が駅、親が前駅、子どもが次駅。壁紙保存・共有リンク |
 
 データは全部、自分の端末の中だけに保存されます。
 

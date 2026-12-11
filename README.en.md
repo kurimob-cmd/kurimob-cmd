@@ -28,6 +28,7 @@ I build small browser-only apps and write about project management.
 | [Wairo Maker](https://kurimob-cmd.github.io/WairoMaker/) | Palettes from 60 traditional Japanese colors — CSS variables, contrast check, palette cards |
 | [Waon Mixer](https://kurimob-cmd.github.io/WaonMixer/) | Japanese ambient sound mixer — rain, cicadas, wind chimes, temple bell, all synthesized live |
 | [Omamori Maker](https://kurimob-cmd.github.io/OmamoriMaker/) | Your name in kanji on a Japanese good-luck charm — pick a wish, save as wallpaper |
+| [Ekiname Maker](https://kurimob-cmd.github.io/EkinameMaker/) | Your family as a Japanese station sign — you are the station, parents before, kids next |
 
 All data stays on your own device.
 
