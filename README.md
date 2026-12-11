@@ -19,6 +19,7 @@
 | [和柄メーカー](https://kurimob-cmd.github.io/WagaraMaker/) | 青海波・麻の葉など和柄12種をシームレスパターンで生成。タイル・壁紙・CSS書き出し |
 | [和色メーカー](https://kurimob-cmd.github.io/WairoMaker/) | 伝統色60色から配色パレット作成。季節プリセット・CSS変数・コントラストチェック |
 | [和音ミキサー](https://kurimob-cmd.github.io/WaonMixer/) | 雨・蝉・風鈴・寺の鐘・琴を混ぜる和の音風景ミキサー。全てその場で音声合成 |
+| [禅の砂庭](https://kurimob-cmd.github.io/ZenGarden/) | 枯山水の砂庭を指でなぞって熊手模様、石を置いて同心円。琴BGMと砂をかく音付き、庭ごと共有リンク |
 
 ### 子どもの学習
 

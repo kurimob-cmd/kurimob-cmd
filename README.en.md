@@ -19,6 +19,7 @@ I build small browser-only apps and write about project management.
 | [Wagara Maker](https://kurimob-cmd.github.io/WagaraMaker/) | Seamless traditional Japanese patterns — tile PNG, wallpaper and CSS export |
 | [Wairo Maker](https://kurimob-cmd.github.io/WairoMaker/) | Palettes from 60 traditional Japanese colors — CSS variables, contrast check, palette cards |
 | [Waon Mixer](https://kurimob-cmd.github.io/WaonMixer/) | Japanese ambient sound mixer — rain, cicadas, wind chimes, temple bell, all synthesized live |
+| [Zen Garden](https://kurimob-cmd.github.io/ZenGarden/) | Rake grooves into a karesansui sand garden, place mossy stones, draw rings — with koto BGM and realistic raking sounds. The whole garden fits in the share link |
 
 ### Kids' Learning
 
