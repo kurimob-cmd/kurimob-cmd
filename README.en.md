@@ -20,6 +20,7 @@ I build small browser-only apps and write about project management.
 | [Wairo Maker](https://kurimob-cmd.github.io/WairoMaker/) | Palettes from 60 traditional Japanese colors — CSS variables, contrast check, palette cards |
 | [Waon Mixer](https://kurimob-cmd.github.io/WaonMixer/) | Japanese ambient sound mixer — rain, cicadas, wind chimes, temple bell, all synthesized live |
 | [Zen Garden](https://kurimob-cmd.github.io/ZenGarden/) | Rake grooves into a karesansui sand garden, place mossy stones, draw rings — with koto BGM and realistic raking sounds. The whole garden fits in the share link |
+| [Kingyo Sukui](https://kurimob-cmd.github.io/KingyoSukui/) | Scoop goldfish with a fragile paper net at a Japanese summer festival — 12 varieties to collect, game over when the poi tears |
 
 ### Kids' Learning
 
