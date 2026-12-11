@@ -27,6 +27,7 @@
 | [基本情報 過去問トレーニング](https://kurimob-cmd.github.io/KihonJohoQuiz/) | 科目A対策。電卓付き・忘却曲線で復習・解説付き |
 | [和柄メーカー](https://kurimob-cmd.github.io/WagaraMaker/) | 青海波・麻の葉など和柄12種をシームレスパターンで生成。タイル・壁紙・CSS書き出し |
 | [和色メーカー](https://kurimob-cmd.github.io/WairoMaker/) | 伝統色60色から配色パレット作成。季節プリセット・CSS変数・コントラストチェック |
+| [和音ミキサー](https://kurimob-cmd.github.io/WaonMixer/) | 雨・蝉・風鈴・寺の鐘・琴を混ぜる和の音風景ミキサー。全てその場で音声合成 |
 
 データは全部、自分の端末の中だけに保存されます。
 

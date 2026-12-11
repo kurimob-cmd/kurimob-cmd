@@ -26,6 +26,7 @@ I build small browser-only apps and write about project management.
 | [Samurai Name Certificate](https://kurimob-cmd.github.io/SamuraiCertificate/) | Your name as kanji, crest and warrior title on an official-looking certificate |
 | [Wagara Maker](https://kurimob-cmd.github.io/WagaraMaker/) | Seamless traditional Japanese patterns — tile PNG, wallpaper and CSS export |
 | [Wairo Maker](https://kurimob-cmd.github.io/WairoMaker/) | Palettes from 60 traditional Japanese colors — CSS variables, contrast check, palette cards |
+| [Waon Mixer](https://kurimob-cmd.github.io/WaonMixer/) | Japanese ambient sound mixer — rain, cicadas, wind chimes, temple bell, all synthesized live |
 
 All data stays on your own device.
 
