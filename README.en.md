@@ -22,6 +22,7 @@ I build small browser-only apps and write about project management.
 | [Zen Garden](https://kurimob-cmd.github.io/ZenGarden/) | Rake grooves into a karesansui sand garden, place mossy stones, draw rings — with koto BGM and realistic raking sounds. The whole garden fits in the share link |
 | [Kingyo Sukui](https://kurimob-cmd.github.io/KingyoSukui/) | Scoop goldfish with a fragile paper net at a Japanese summer festival — 12 varieties to collect, game over when the poi tears |
 | [Taiyaki Clicker](https://kurimob-cmd.github.io/TaiyakiClicker/) | Idle clicker: bake and sell taiyaki, unlock 7 flavors, grow a festival stall into a taiyaki empire — earns while you're away |
+| [Bento Builder](https://kurimob-cmd.github.io/BentoBuilder/) | Pack 24 Japanese side dishes into a lunch box and get a photogenic score — save a card, share your creation |
 
 ### Kids' Learning
 
