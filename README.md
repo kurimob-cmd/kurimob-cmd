@@ -6,32 +6,54 @@
 
 ## アプリ（全部無料・登録不要・ブラウザだけ）
 
+### 和シリーズ（名前・日本文化）
+
+| アプリ | 内容 |
+| --- | --- |
+| [印鑑・家紋メーカー](https://kurimob-cmd.github.io/KamonMaker/) | 名前を当て字漢字にして家紋にする。Emma→恵真 |
+| [駅名標メーカー](https://kurimob-cmd.github.io/EkinameMaker/) | 家族が路線図になる駅名標。親2駅が合流して自分になり、子どもへ分岐する。壁紙保存・共有リンク |
+| [お守りメーカー](https://kurimob-cmd.github.io/OmamoriMaker/) | 名前を漢字にしてお守りに。願い8種、壁紙保存・共有リンク |
+| [侍名証明書メーカー](https://kurimob-cmd.github.io/SamuraiCertificate/) | 名前から漢字・家紋・称号入りの証明書を発行。同じ名前は同じ結果 |
+| [浮世絵カメラ](https://kurimob-cmd.github.io/UkiyoeCam/) | 写真を木版画風に変換。版画がURLに入って共有できる |
+| [和柄メーカー](https://kurimob-cmd.github.io/WagaraMaker/) | 青海波・麻の葉など和柄12種をシームレスパターンで生成。タイル・壁紙・CSS書き出し |
+| [和色メーカー](https://kurimob-cmd.github.io/WairoMaker/) | 伝統色60色から配色パレット作成。季節プリセット・CSS変数・コントラストチェック |
+| [和音ミキサー](https://kurimob-cmd.github.io/WaonMixer/) | 雨・蝉・風鈴・寺の鐘・琴を混ぜる和の音風景ミキサー。全てその場で音声合成 |
+
+### 子どもの学習
+
 | アプリ | 内容 |
 | --- | --- |
 | [かんじマスター](https://kurimob-cmd.github.io/KanjiMaster/) | 小学1〜6年の漢字読み練習。忘却曲線に沿った復習（SRS）付き |
 | [けいさんマスター](https://kurimob-cmd.github.io/CalcMaster/) | 0〜6年生向け計算ゲーム |
-| [ポケットペット](https://kurimob-cmd.github.io/PocketPet/) | 卵から育てる育成ペット。QRコードで交流・交配、ごはんはドリルの星で買える |
-| [こえへんマスター](https://kurimob-cmd.github.io/VoiceChanger/) | 3秒録音して10種のフィルタで声を変える。声をURLに埋め込んで共有できる |
-| [料理の工程タイマー](https://kurimob-cmd.github.io/Timer/) | 強火◯分→弱火◯分→蒸らし、料理の工程を順番にタイマーで回す |
 | [タイムトライアル](https://kurimob-cmd.github.io/TimeTrial/) | 百マス計算など市販ドリルのタイム記録と比較 |
+| [ポケットペット](https://kurimob-cmd.github.io/PocketPet/) | 卵から育てる育成ペット。QRコードで交流・交配、ごはんはドリルの星で買える |
+
+### 暮らしの台帳・道具
+
+| アプリ | 内容 |
+| --- | --- |
 | [家計簿](https://kurimob-cmd.github.io/HouseholdBudget/) | 登録不要の家計簿。CSV書き出し・取り込み付き |
 | [フリマ台帳](https://kurimob-cmd.github.io/FleaMarketLedger/) | メルカリ等の手数料・利益を自動計算 |
 | [医療費台帳](https://kurimob-cmd.github.io/MedicalExpenseLedger/) | 医療費控除の明細書に合わせた集計 |
+| [料理の工程タイマー](https://kurimob-cmd.github.io/Timer/) | 強火◯分→弱火◯分→蒸らし、料理の工程を順番にタイマーで回す |
+
+### 遊び・レトロ
+
+| アプリ | 内容 |
+| --- | --- |
 | [絶対に押すなボタン](https://kurimob-cmd.github.io/DontPushTheButton/) | 100回分の台本があるジョークゲーム |
 | [ビンゴギャラクシー](https://kurimob-cmd.github.io/BingoGalaxy/) | セガのメダルゲーム「BINGO GALAXY」のファンメイド・ブラウザ再現 |
 | [ゲームボーイ風カメラ](https://kurimob-cmd.github.io/GameboyCum/) | 128×112・4階調・網点ディザリングのレトロカメラ。写真をURLに埋め込んで共有できる |
 | [チップチューン作曲マシン](https://kurimob-cmd.github.io/ChiptuneMaker/) | 16ステップの8bitループ作曲。曲全体が84文字のURLに入る |
-| [印鑑・家紋メーカー](https://kurimob-cmd.github.io/KamonMaker/) | 名前を当て字漢字にして家紋にする。Emma→恵真 |
-| [浮世絵カメラ](https://kurimob-cmd.github.io/UkiyoeCam/) | 写真を木版画風に変換。版画がURLに入って共有できる |
-| [侍名証明書メーカー](https://kurimob-cmd.github.io/SamuraiCertificate/) | 名前から漢字・家紋・称号入りの証明書を発行。同じ名前は同じ結果 |
-| [基本情報 過去問トレーニング](https://kurimob-cmd.github.io/KihonJohoQuiz/) | 科目A対策。電卓付き・忘却曲線で復習・解説付き |
-| [和柄メーカー](https://kurimob-cmd.github.io/WagaraMaker/) | 青海波・麻の葉など和柄12種をシームレスパターンで生成。タイル・壁紙・CSS書き出し |
-| [和色メーカー](https://kurimob-cmd.github.io/WairoMaker/) | 伝統色60色から配色パレット作成。季節プリセット・CSS変数・コントラストチェック |
-| [和音ミキサー](https://kurimob-cmd.github.io/WaonMixer/) | 雨・蝉・風鈴・寺の鐘・琴を混ぜる和の音風景ミキサー。全てその場で音声合成 |
-| [お守りメーカー](https://kurimob-cmd.github.io/OmamoriMaker/) | 名前を漢字にしてお守りに。願い8種、壁紙保存・共有リンク |
-| [駅名標メーカー](https://kurimob-cmd.github.io/EkinameMaker/) | 家族を駅名標に。自分が駅、親が前駅、子どもが次駅。壁紙保存・共有リンク |
+| [こえへんマスター](https://kurimob-cmd.github.io/VoiceChanger/) | 3秒録音して10種のフィルタで声を変える。声をURLに埋め込んで共有できる |
 
-データは全部、自分の端末の中だけに保存されます。
+### 資格試験
+
+| アプリ | 内容 |
+| --- | --- |
+| [基本情報 過去問トレーニング](https://kurimob-cmd.github.io/KihonJohoQuiz/) | 科目A対策、全171問（IPA公開過去問51問＋オリジナル120問）。電卓付き・忘却曲線で復習・解説付き |
+
+データは全部、自分の端末の中だけに保存されます。一部のアプリは [itch.io](https://kurimob-cmd.itch.io/) でも遊べます。
 
 ## バケット式プロジェクト管理
 
@@ -43,3 +65,4 @@
 - note（プロマネ極意・子育て・家庭学習）：https://note.com/lucid_heron654
 - Qiita：https://qiita.com/kuri-cmd
 - X：https://x.com/NipponTimePrtcl
+- itch.io：https://kurimob-cmd.itch.io/

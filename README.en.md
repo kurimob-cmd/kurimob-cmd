@@ -6,31 +6,54 @@ I build small browser-only apps and write about project management.
 
 ## Apps (all free, no sign-up, runs in your browser)
 
+### Japanese Series (names & Japanese culture)
+
+| App | What it does |
+| --- | --- |
+| [Hanko & Kamon Maker](https://kurimob-cmd.github.io/KamonMaker/) | Your name as ateji kanji inside a Japanese family crest. Emma → 恵真 |
+| [Ekiname Maker](https://kurimob-cmd.github.io/EkinameMaker/) | Your family as a Japanese station sign — two parent stations merge into you, then branch out to your kids |
+| [Omamori Maker](https://kurimob-cmd.github.io/OmamoriMaker/) | Your name in kanji on a Japanese good-luck charm — pick a wish, save as wallpaper |
+| [Samurai Name Certificate](https://kurimob-cmd.github.io/SamuraiCertificate/) | Your name as kanji, crest and warrior title on an official-looking certificate |
+| [Ukiyo-e Camera](https://kurimob-cmd.github.io/UkiyoeCam/) | Your photo, but it's 1831. Woodblock print filter, shareable by URL |
+| [Wagara Maker](https://kurimob-cmd.github.io/WagaraMaker/) | Seamless traditional Japanese patterns — tile PNG, wallpaper and CSS export |
+| [Wairo Maker](https://kurimob-cmd.github.io/WairoMaker/) | Palettes from 60 traditional Japanese colors — CSS variables, contrast check, palette cards |
+| [Waon Mixer](https://kurimob-cmd.github.io/WaonMixer/) | Japanese ambient sound mixer — rain, cicadas, wind chimes, temple bell, all synthesized live |
+
+### Kids' Learning
+
 | App | What it does |
 | --- | --- |
 | [KanjiMaster](https://kurimob-cmd.github.io/KanjiMaster/) | Kanji reading practice for grades 1–6 with forgetting-curve SRS |
 | [CalcMaster](https://kurimob-cmd.github.io/CalcMaster/) | Arithmetic game for kids, grades 0–6 |
-| [PocketPet](https://kurimob-cmd.github.io/PocketPet/) | Virtual pet raised from an egg. QR-code interaction & breeding; food is bought with stars earned in the drill apps |
-| [VoiceChanger](https://kurimob-cmd.github.io/VoiceChanger/) | Record 3 seconds, apply 10 voice filters. Your voice itself can be embedded in a share URL |
-| [Cooking Process Timer](https://kurimob-cmd.github.io/Timer/) | Step-by-step cooking timer: high heat → low heat → steaming |
 | [TimeTrial](https://kurimob-cmd.github.io/TimeTrial/) | Timer & records for commercial drill books |
+| [PocketPet](https://kurimob-cmd.github.io/PocketPet/) | Virtual pet raised from an egg. QR-code interaction & breeding; food is bought with stars earned in the drill apps |
+
+### Household Ledgers & Tools
+
+| App | What it does |
+| --- | --- |
 | [HouseholdBudget](https://kurimob-cmd.github.io/HouseholdBudget/) | Household budget with CSV export/import |
 | [FleaMarketLedger](https://kurimob-cmd.github.io/FleaMarketLedger/) | Flea-market sales & profit ledger |
 | [MedicalExpenseLedger](https://kurimob-cmd.github.io/MedicalExpenseLedger/) | Medical expense ledger for Japan's tax deduction |
+| [Cooking Process Timer](https://kurimob-cmd.github.io/Timer/) | Step-by-step cooking timer: high heat → low heat → steaming |
+
+### Play & Retro
+
+| App | What it does |
+| --- | --- |
 | [DontPushTheButton](https://kurimob-cmd.github.io/DontPushTheButton/) | Don't push the button — a 100-step joke game |
 | [BingoGalaxy](https://kurimob-cmd.github.io/BingoGalaxy/) | Fan-made browser recreation of SEGA's medal game BINGO GALAXY |
 | [Game Boy Camera](https://kurimob-cmd.github.io/GameboyCum/) | 128x112, 4 shades, Bayer dithering retro camera. Photos shareable inside the URL |
 | [Chiptune Maker](https://kurimob-cmd.github.io/ChiptuneMaker/) | 16-step 8-bit loop maker. The whole song fits in an 84-character URL |
-| [Hanko & Kamon Maker](https://kurimob-cmd.github.io/KamonMaker/) | Your name as ateji kanji inside a Japanese family crest. Emma → 恵真 |
-| [Ukiyo-e Camera](https://kurimob-cmd.github.io/UkiyoeCam/) | Your photo, but it's 1831. Woodblock print filter, shareable by URL |
-| [Samurai Name Certificate](https://kurimob-cmd.github.io/SamuraiCertificate/) | Your name as kanji, crest and warrior title on an official-looking certificate |
-| [Wagara Maker](https://kurimob-cmd.github.io/WagaraMaker/) | Seamless traditional Japanese patterns — tile PNG, wallpaper and CSS export |
-| [Wairo Maker](https://kurimob-cmd.github.io/WairoMaker/) | Palettes from 60 traditional Japanese colors — CSS variables, contrast check, palette cards |
-| [Waon Mixer](https://kurimob-cmd.github.io/WaonMixer/) | Japanese ambient sound mixer — rain, cicadas, wind chimes, temple bell, all synthesized live |
-| [Omamori Maker](https://kurimob-cmd.github.io/OmamoriMaker/) | Your name in kanji on a Japanese good-luck charm — pick a wish, save as wallpaper |
-| [Ekiname Maker](https://kurimob-cmd.github.io/EkinameMaker/) | Your family as a Japanese station sign — you are the station, parents before, kids next |
+| [VoiceChanger](https://kurimob-cmd.github.io/VoiceChanger/) | Record 3 seconds, apply 10 voice filters. Your voice itself can be embedded in a share URL |
 
-All data stays on your own device.
+### Exam Prep
+
+| App | What it does |
+| --- | --- |
+| [KihonJohoQuiz](https://kurimob-cmd.github.io/KihonJohoQuiz/) | Practice for Japan's Fundamental Information Technology Engineer exam — 171 questions, calculator and forgetting-curve review included (in Japanese) |
+
+All data stays on your own device. Some apps are also playable on [itch.io](https://kurimob-cmd.itch.io/).
 
 ## Bucket-style project management
 
@@ -42,3 +65,4 @@ All data stays on your own device.
 - note (project management, parenting & home learning, in Japanese): https://note.com/lucid_heron654
 - Qiita: https://qiita.com/kuri-cmd
 - X: https://x.com/NipponTimePrtcl
+- itch.io: https://kurimob-cmd.itch.io/
