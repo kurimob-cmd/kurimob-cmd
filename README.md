@@ -21,6 +21,7 @@
 | [和音ミキサー](https://kurimob-cmd.github.io/WaonMixer/) | 雨・蝉・風鈴・寺の鐘・琴を混ぜる和の音風景ミキサー。全てその場で音声合成 |
 | [禅の砂庭](https://kurimob-cmd.github.io/ZenGarden/) | 枯山水の砂庭を指でなぞって熊手模様、石を置いて同心円。琴BGMと砂をかく音付き、庭ごと共有リンク |
 | [金魚すくい](https://kurimob-cmd.github.io/KingyoSukui/) | 紙のポイで金魚をすくう夏祭りゲーム。全12種の図鑑、ポイが破れたら終了。結果カード保存・共有リンク |
+| [たい焼き放置クリッカー](https://kurimob-cmd.github.io/TaiyakiClicker/) | たい焼きを焼いて売る放置クリッカー。味7種を解禁し、屋台からたい焼き帝国へ。離れている間も売上が貯まる |
 
 ### 子どもの学習
 
