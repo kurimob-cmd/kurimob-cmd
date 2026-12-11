@@ -44,7 +44,7 @@
 | [絶対に押すなボタン](https://kurimob-cmd.github.io/DontPushTheButton/) | 100回分の台本があるジョークゲーム |
 | [ビンゴギャラクシー](https://kurimob-cmd.github.io/BingoGalaxy/) | セガのメダルゲーム「BINGO GALAXY」のファンメイド・ブラウザ再現 |
 | [ゲームボーイ風カメラ](https://kurimob-cmd.github.io/GameboyCum/) | 128×112・4階調・網点ディザリングのレトロカメラ。写真をURLに埋め込んで共有できる |
-| [チップチューン作曲マシン](https://kurimob-cmd.github.io/ChiptuneMaker/) | 16ステップの8bitループ作曲。曲全体が84文字のURLに入る |
+| [チップチューン作曲マシン](https://kurimob-cmd.github.io/ChiptuneMaker/) | 16ステップの8bitループ作曲。曲全体が75文字のURLに入る |
 | [こえへんマスター](https://kurimob-cmd.github.io/VoiceChanger/) | 3秒録音して10種のフィルタで声を変える。声をURLに埋め込んで共有できる |
 
 ### 資格試験
