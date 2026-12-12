@@ -52,6 +52,7 @@ I build small browser-only apps and write about project management.
 | [Game Boy Camera](https://kurimob-cmd.github.io/GameboyCum/) | 128x112, 4 shades, Bayer dithering retro camera. Photos shareable inside the URL |
 | [Chiptune Maker](https://kurimob-cmd.github.io/ChiptuneMaker/) | 16-step 8-bit loop maker. The whole song fits in a 75-character URL |
 | [VoiceChanger](https://kurimob-cmd.github.io/VoiceChanger/) | Record 3 seconds, apply 10 voice filters. Your voice itself can be embedded in a share URL |
+| [BOUNCE SYNTH](https://kurimob-cmd.github.io/BounceSynth/) | Draw glowing lines and falling balls bounce off them, playing a generative melody. Zero dissonance, stages shareable as URLs |
 
 ### Exam Prep
 

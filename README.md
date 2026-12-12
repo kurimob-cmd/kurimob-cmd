@@ -52,6 +52,7 @@
 | [ゲームボーイ風カメラ](https://kurimob-cmd.github.io/GameboyCum/) | 128×112・4階調・網点ディザリングのレトロカメラ。写真をURLに埋め込んで共有できる |
 | [チップチューン作曲マシン](https://kurimob-cmd.github.io/ChiptuneMaker/) | 16ステップの8bitループ作曲。曲全体が75文字のURLに入る |
 | [こえへんマスター](https://kurimob-cmd.github.io/VoiceChanger/) | 3秒録音して10種のフィルタで声を変える。声をURLに埋め込んで共有できる |
+| [BOUNCE SYNTH](https://kurimob-cmd.github.io/BounceSynth/) | 線を描くと光の玉が跳ね返って音を奏でる。不協和音ゼロのジェネレーティブ・シーケンサー、ステージはURLで共有 |
 
 ### 資格試験
 
