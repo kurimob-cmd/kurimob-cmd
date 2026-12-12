@@ -30,6 +30,7 @@
 | --- | --- |
 | [かんじマスター](https://kurimob-cmd.github.io/KanjiMaster/) | 小学1〜6年の漢字読み練習。忘却曲線に沿った復習（SRS）付き |
 | [けいさんマスター](https://kurimob-cmd.github.io/CalcMaster/) | 0〜6年生向け計算ゲーム |
+| [フォニックスマスター](https://kurimob-cmd.github.io/PhonicsMaster/) | 文字をタップすると音が鳴る英語フォニックス練習。男・女・子供の3つの声は全部その場で音声合成 |
 | [タイムトライアル](https://kurimob-cmd.github.io/TimeTrial/) | 百マス計算など市販ドリルのタイム記録と比較 |
 | [ポケットペット](https://kurimob-cmd.github.io/PocketPet/) | 卵から育てる育成ペット。QRコードで交流・交配、ごはんはドリルの星で買える |
 

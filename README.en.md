@@ -30,6 +30,7 @@ I build small browser-only apps and write about project management.
 | --- | --- |
 | [KanjiMaster](https://kurimob-cmd.github.io/KanjiMaster/) | Kanji reading practice for grades 1–6 with forgetting-curve SRS |
 | [CalcMaster](https://kurimob-cmd.github.io/CalcMaster/) | Arithmetic game for kids, grades 0–6 |
+| [PhonicsMaster](https://kurimob-cmd.github.io/PhonicsMaster/) | Tap a letter, hear its sound — phonics practice with three formant-synthesized voices (dad, mom, kid), no audio files |
 | [TimeTrial](https://kurimob-cmd.github.io/TimeTrial/) | Timer & records for commercial drill books |
 | [PocketPet](https://kurimob-cmd.github.io/PocketPet/) | Virtual pet raised from an egg. QR-code interaction & breeding; food is bought with stars earned in the drill apps |
 
