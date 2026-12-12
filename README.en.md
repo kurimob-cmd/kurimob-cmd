@@ -54,6 +54,7 @@ I build small browser-only apps and write about project management.
 | [VoiceChanger](https://kurimob-cmd.github.io/VoiceChanger/) | Record 3 seconds, apply 10 voice filters. Your voice itself can be embedded in a share URL |
 | [BOUNCE SYNTH](https://kurimob-cmd.github.io/BounceSynth/) | Draw glowing lines and falling balls bounce off them, playing a generative melody. Zero dissonance, stages shareable as URLs |
 | [ECHO MAZE](https://kurimob-cmd.github.io/EchoMaze/) | A pitch-black maze navigated by echolocation alone. Ping to briefly reveal the walls — but something in the dark is listening |
+| [CITY OVERLAY](https://kurimob-cmd.github.io/CityOverlay/) | Overlay 44 city silhouettes at true scale — is Manhattan bigger than the Yamanote loop? Density dots and comparison cards included |
 
 ### Exam Prep
 
