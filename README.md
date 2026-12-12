@@ -53,6 +53,7 @@
 | [チップチューン作曲マシン](https://kurimob-cmd.github.io/ChiptuneMaker/) | 16ステップの8bitループ作曲。曲全体が75文字のURLに入る |
 | [こえへんマスター](https://kurimob-cmd.github.io/VoiceChanger/) | 3秒録音して10種のフィルタで声を変える。声をURLに埋め込んで共有できる |
 | [BOUNCE SYNTH](https://kurimob-cmd.github.io/BounceSynth/) | 線を描くと光の玉が跳ね返って音を奏でる。不協和音ゼロのジェネレーティブ・シーケンサー、ステージはURLで共有 |
+| [ECHO MAZE](https://kurimob-cmd.github.io/EchoMaze/) | 真っ暗な迷路を音波の反響だけを頼りに進む。ソナーで一瞬だけ壁が浮かび上がる、音に反応する敵付きの探索ゲーム |
 
 ### 資格試験
 
