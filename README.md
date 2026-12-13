@@ -57,6 +57,7 @@
 | [ECHO MAZE](https://kurimob-cmd.github.io/EchoMaze/) | 真っ暗な迷路を音波の反響だけを頼りに進む。ソナーで一瞬だけ壁が浮かび上がる、音に反応する敵付きの探索ゲーム |
 | [CITY OVERLAY](https://kurimob-cmd.github.io/CityOverlay/) | 世界44エリアのシルエットを実寸で重ねて比べる。山手線内側とマンハッタン、どっちが広い？人口密度ドット・比較カード付き |
 | [ONE STROKE JAPAN](https://kurimob-cmd.github.io/OneStrokeJapan/) | 今日の都道府県を記憶だけで一筆描き。一致率%で採点、デイリー挑戦とストリーク記録付き |
+| [CurlClone](https://kurimob-cmd.github.io/CurlClone/) | ブラウザで本物のcurl。実際にHTTPリクエストを送れて、コマンドと結果が履歴として蓄積される。CORSプロキシ再試行付き |
 
 ### 資格試験
 

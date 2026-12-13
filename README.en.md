@@ -57,6 +57,7 @@ I build small browser-only apps and write about project management.
 | [ECHO MAZE](https://kurimob-cmd.github.io/EchoMaze/) | A pitch-black maze navigated by echolocation alone. Ping to briefly reveal the walls — but something in the dark is listening |
 | [CITY OVERLAY](https://kurimob-cmd.github.io/CityOverlay/) | Overlay 44 city silhouettes at true scale — is Manhattan bigger than the Yamanote loop? Density dots and comparison cards included |
 | [ONE STROKE JAPAN](https://kurimob-cmd.github.io/OneStrokeJapan/) | Draw today's Japanese prefecture from memory in one stroke. Scored by match %, with a daily challenge and streaks |
+| [CurlClone](https://kurimob-cmd.github.io/CurlClone/) | Real curl in your browser. Sends actual HTTP requests and accumulates every command and result in a searchable history, with CORS proxy retry |
 
 ### Exam Prep
 
