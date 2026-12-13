@@ -58,6 +58,7 @@
 | [CITY OVERLAY](https://kurimob-cmd.github.io/CityOverlay/) | 世界44エリアのシルエットを実寸で重ねて比べる。山手線内側とマンハッタン、どっちが広い？人口密度ドット・比較カード付き |
 | [ONE STROKE JAPAN](https://kurimob-cmd.github.io/OneStrokeJapan/) | 今日の都道府県を記憶だけで一筆描き。一致率%で採点、デイリー挑戦とストリーク記録付き |
 | [CurlClone](https://kurimob-cmd.github.io/CurlClone/) | ブラウザで本物のcurl。実際にHTTPリクエストを送れて、コマンドと結果が履歴として蓄積される。CORSプロキシ再試行付き |
+| [SPEND A FORTUNE JP](https://kurimob-cmd.github.io/SpendAFortuneJP/) | 60秒で1兆円、使い切れる？おにぎり147円から城487億円、コンビニ全店買い占めまで。残金をゼロに近づける、レシートとデイリー挑戦付き |
 
 ### 資格試験
 
