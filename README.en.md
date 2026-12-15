@@ -4,7 +4,7 @@
 
 I build small browser-only apps and write about project management.
 
-## Apps (38 total — all free, no sign-up, runs in your browser)
+## Apps (39 total — all free, no sign-up, runs in your browser)
 
 ### Japanese Series (13 — names & Japanese culture)
 
@@ -53,7 +53,7 @@ I build small browser-only apps and write about project management.
 | [Interceptlet](https://kurimob-cmd.github.io/Interceptlet/) | Bookmarklet request interceptor. Stop and rewrite form / fetch / XHR requests on any page — no CORS wall, record-only by default so busy sites stay safe |
 | [CurlLet](https://kurimob-cmd.github.io/CurlLet/) | Bookmarklet curl client. Send requests with any method, headers and body from inside the page you are viewing — paste a curl command to import it, copy any request back out as curl |
 
-### Play & Retro (10)
+### Play & Retro (11)
 
 | App | What it does |
 | --- | --- |
@@ -67,6 +67,7 @@ I build small browser-only apps and write about project management.
 | [CITY OVERLAY](https://kurimob-cmd.github.io/CityOverlay/) | Overlay 44 city silhouettes at true scale — is Manhattan bigger than the Yamanote loop? Density dots and comparison cards included |
 | [ONE STROKE JAPAN](https://kurimob-cmd.github.io/OneStrokeJapan/) | Draw today's Japanese prefecture from memory in one stroke. Scored by match %, with a daily challenge and streaks |
 | [SPEND A FORTUNE JP](https://kurimob-cmd.github.io/SpendAFortuneJP/) | Can you spend ¥1,000,000,000,000 in 60 seconds? From a ¥147 onigiri to a ¥48.7 billion castle and every convenience store in Japan. Get your balance to ¥0, with a receipt and a daily challenge |
+| [C SPIN](https://kurimob-cmd.github.io/C-SPIN/) | Spin the C and keep the ball inside. The gap and gravity change with a warning — how many rotations can you survive? |
 
 ### Exam Prep (1)
 
