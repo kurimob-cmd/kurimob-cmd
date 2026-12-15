@@ -4,9 +4,9 @@
 
 ブラウザだけで動く小さなアプリを作って、プロジェクト管理のやり方を書き直しています。
 
-## アプリ（全部無料・登録不要・ブラウザだけ）
+## アプリ（全37本・全部無料・登録不要・ブラウザだけ）
 
-### 和シリーズ（名前・日本文化）
+### 和シリーズ（13本・名前・日本文化）
 
 | アプリ | 内容 |
 | --- | --- |
@@ -24,7 +24,7 @@
 | [たい焼き放置クリッカー](https://kurimob-cmd.github.io/TaiyakiClicker/) | たい焼きを焼いて売る放置クリッカー。味7種を解禁し、屋台からたい焼き帝国へ。離れている間も売上が貯まる |
 | [弁当ビルダー](https://kurimob-cmd.github.io/BentoBuilder/) | おかず24種を弁当箱に詰めて映えスコア判定。完成カード保存・共有リンク |
 
-### 子どもの学習
+### 子どもの学習（5本）
 
 | アプリ | 内容 |
 | --- | --- |
@@ -34,7 +34,7 @@
 | [タイムトライアル](https://kurimob-cmd.github.io/TimeTrial/) | 百マス計算など市販ドリルのタイム記録と比較 |
 | [ポケットペット](https://kurimob-cmd.github.io/PocketPet/) | 卵から育てる育成ペット。QRコードで交流・交配、ごはんはドリルの星で買える |
 
-### 暮らしの台帳・道具
+### 暮らしの台帳・道具（5本）
 
 | アプリ | 内容 |
 | --- | --- |
@@ -44,7 +44,15 @@
 | [サブスク棚卸し](https://kurimob-cmd.github.io/SubscLedger/) | サブスクを全部書き出して月額・年額換算。使ってないものは解約候補にして節約額を計算 |
 | [料理の工程タイマー](https://kurimob-cmd.github.io/Timer/) | 強火◯分→弱火◯分→蒸らし、料理の工程を順番にタイマーで回す |
 
-### 遊び・レトロ
+### 開発者ツール（3本）
+
+| アプリ | 内容 |
+| --- | --- |
+| [Log Detective](https://kurimob-cmd.github.io/LogDetective/) | 複数ログを1本の時間軸に統合して障害を追う。時刻補正・横断検索・ID関連付け・異常検出、データは端末の中だけ |
+| [Interceptlet](https://kurimob-cmd.github.io/Interceptlet/) | ブックマークレット型リクエスト・インターセプター。任意のページでフォーム送信／fetch／XHRを止めて書き換え。CORSの壁なし、記録のみ既定で通信量の多いサイトでも安全 |
+| [CurlLet](https://kurimob-cmd.github.io/CurlLet/) | ブックマークレット版curlクライアント。表示中のページの中でメソッド・URL・ヘッダ・ボディを指定して送信、curlコマンドの貼り付け解析と生成も。同一オリジンならCookie付きで自由 |
+
+### 遊び・レトロ（10本）
 
 | アプリ | 内容 |
 | --- | --- |
@@ -57,11 +65,9 @@
 | [ECHO MAZE](https://kurimob-cmd.github.io/EchoMaze/) | 真っ暗な迷路を音波の反響だけを頼りに進む。ソナーで一瞬だけ壁が浮かび上がる、音に反応する敵付きの探索ゲーム |
 | [CITY OVERLAY](https://kurimob-cmd.github.io/CityOverlay/) | 世界44エリアのシルエットを実寸で重ねて比べる。山手線内側とマンハッタン、どっちが広い？人口密度ドット・比較カード付き |
 | [ONE STROKE JAPAN](https://kurimob-cmd.github.io/OneStrokeJapan/) | 今日の都道府県を記憶だけで一筆描き。一致率%で採点、デイリー挑戦とストリーク記録付き |
-| [Interceptlet](https://kurimob-cmd.github.io/Interceptlet/) | ブックマークレット型リクエスト・インターセプター。任意のページでフォーム送信／fetch／XHRを止めて書き換え。CORSの壁なし、記録のみ既定で通信量の多いサイトでも安全 |
-| [CurlLet](https://kurimob-cmd.github.io/CurlLet/) | ブックマークレット版curlクライアント。表示中のページの中でメソッド・URL・ヘッダ・ボディを指定して送信、curlコマンドの貼り付け解析と生成も。同一オリジンならCookie付きで自由 |
 | [SPEND A FORTUNE JP](https://kurimob-cmd.github.io/SpendAFortuneJP/) | 60秒で1兆円、使い切れる？おにぎり147円から城487億円、コンビニ全店買い占めまで。残金をゼロに近づける、レシートとデイリー挑戦付き |
 
-### 資格試験
+### 資格試験（1本）
 
 | アプリ | 内容 |
 | --- | --- |

@@ -4,9 +4,9 @@
 
 I build small browser-only apps and write about project management.
 
-## Apps (all free, no sign-up, runs in your browser)
+## Apps (37 total — all free, no sign-up, runs in your browser)
 
-### Japanese Series (names & Japanese culture)
+### Japanese Series (13 — names & Japanese culture)
 
 | App | What it does |
 | --- | --- |
@@ -24,7 +24,7 @@ I build small browser-only apps and write about project management.
 | [Taiyaki Clicker](https://kurimob-cmd.github.io/TaiyakiClicker/) | Idle clicker: bake and sell taiyaki, unlock 7 flavors, grow a festival stall into a taiyaki empire — earns while you're away |
 | [Bento Builder](https://kurimob-cmd.github.io/BentoBuilder/) | Pack 24 Japanese side dishes into a lunch box and get a photogenic score — save a card, share your creation |
 
-### Kids' Learning
+### Kids' Learning (5)
 
 | App | What it does |
 | --- | --- |
@@ -34,7 +34,7 @@ I build small browser-only apps and write about project management.
 | [TimeTrial](https://kurimob-cmd.github.io/TimeTrial/) | Timer & records for commercial drill books |
 | [PocketPet](https://kurimob-cmd.github.io/PocketPet/) | Virtual pet raised from an egg. QR-code interaction & breeding; food is bought with stars earned in the drill apps |
 
-### Household Ledgers & Tools
+### Household Ledgers & Tools (5)
 
 | App | What it does |
 | --- | --- |
@@ -44,7 +44,15 @@ I build small browser-only apps and write about project management.
 | [SubscLedger](https://kurimob-cmd.github.io/SubscLedger/) | Subscription inventory: monthly/yearly totals, unused-service warnings, cancellation savings |
 | [Cooking Process Timer](https://kurimob-cmd.github.io/Timer/) | Step-by-step cooking timer: high heat → low heat → steaming |
 
-### Play & Retro
+### Developer Tools (3)
+
+| App | What it does |
+| --- | --- |
+| [Log Detective](https://kurimob-cmd.github.io/LogDetective/) | Merge web, app and DB logs onto one timeline to trace incidents — time-offset correction, cross-log search, ID correlation, anomaly detection. Data never leaves your device |
+| [Interceptlet](https://kurimob-cmd.github.io/Interceptlet/) | Bookmarklet request interceptor. Stop and rewrite form / fetch / XHR requests on any page — no CORS wall, record-only by default so busy sites stay safe |
+| [CurlLet](https://kurimob-cmd.github.io/CurlLet/) | Bookmarklet curl client. Send requests with any method, headers and body from inside the page you are viewing — paste a curl command to import it, copy any request back out as curl |
+
+### Play & Retro (10)
 
 | App | What it does |
 | --- | --- |
@@ -57,11 +65,9 @@ I build small browser-only apps and write about project management.
 | [ECHO MAZE](https://kurimob-cmd.github.io/EchoMaze/) | A pitch-black maze navigated by echolocation alone. Ping to briefly reveal the walls — but something in the dark is listening |
 | [CITY OVERLAY](https://kurimob-cmd.github.io/CityOverlay/) | Overlay 44 city silhouettes at true scale — is Manhattan bigger than the Yamanote loop? Density dots and comparison cards included |
 | [ONE STROKE JAPAN](https://kurimob-cmd.github.io/OneStrokeJapan/) | Draw today's Japanese prefecture from memory in one stroke. Scored by match %, with a daily challenge and streaks |
-| [Interceptlet](https://kurimob-cmd.github.io/Interceptlet/) | Bookmarklet request interceptor. Stop and rewrite form / fetch / XHR requests on any page — no CORS wall, record-only by default so busy sites stay safe |
-| [CurlLet](https://kurimob-cmd.github.io/CurlLet/) | Bookmarklet curl client. Send requests with any method, headers and body from inside the page you are viewing — paste a curl command to import it, copy any request back out as curl |
 | [SPEND A FORTUNE JP](https://kurimob-cmd.github.io/SpendAFortuneJP/) | Can you spend ¥1,000,000,000,000 in 60 seconds? From a ¥147 onigiri to a ¥48.7 billion castle and every convenience store in Japan. Get your balance to ¥0, with a receipt and a daily challenge |
 
-### Exam Prep
+### Exam Prep (1)
 
 | App | What it does |
 | --- | --- |
