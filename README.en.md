@@ -4,7 +4,7 @@
 
 I build small browser-only apps and write about project management.
 
-## Apps (37 total — all free, no sign-up, runs in your browser)
+## Apps (38 total — all free, no sign-up, runs in your browser)
 
 ### Japanese Series (13 — names & Japanese culture)
 
@@ -44,11 +44,12 @@ I build small browser-only apps and write about project management.
 | [SubscLedger](https://kurimob-cmd.github.io/SubscLedger/) | Subscription inventory: monthly/yearly totals, unused-service warnings, cancellation savings |
 | [Cooking Process Timer](https://kurimob-cmd.github.io/Timer/) | Step-by-step cooking timer: high heat → low heat → steaming |
 
-### Developer Tools (3)
+### Developer Tools (4)
 
 | App | What it does |
 | --- | --- |
 | [Log Detective](https://kurimob-cmd.github.io/LogDetective/) | Merge web, app and DB logs onto one timeline to trace incidents — time-offset correction, cross-log search, ID correlation, anomaly detection. Data never leaves your device |
+| [HAR Analyzer](https://kurimob-cmd.github.io/HARAnalyzer/) | Drop a HAR file and see which request is slow — waterfall with timing breakdown, slowest/largest Top 5, curl export, secret-header masking. Data never leaves your device |
 | [Interceptlet](https://kurimob-cmd.github.io/Interceptlet/) | Bookmarklet request interceptor. Stop and rewrite form / fetch / XHR requests on any page — no CORS wall, record-only by default so busy sites stay safe |
 | [CurlLet](https://kurimob-cmd.github.io/CurlLet/) | Bookmarklet curl client. Send requests with any method, headers and body from inside the page you are viewing — paste a curl command to import it, copy any request back out as curl |
 

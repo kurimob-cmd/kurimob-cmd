@@ -4,7 +4,7 @@
 
 ブラウザだけで動く小さなアプリを作って、プロジェクト管理のやり方を書き直しています。
 
-## アプリ（全37本・全部無料・登録不要・ブラウザだけ）
+## アプリ（全38本・全部無料・登録不要・ブラウザだけ）
 
 ### 和シリーズ（13本・名前・日本文化）
 
@@ -44,11 +44,12 @@
 | [サブスク棚卸し](https://kurimob-cmd.github.io/SubscLedger/) | サブスクを全部書き出して月額・年額換算。使ってないものは解約候補にして節約額を計算 |
 | [料理の工程タイマー](https://kurimob-cmd.github.io/Timer/) | 強火◯分→弱火◯分→蒸らし、料理の工程を順番にタイマーで回す |
 
-### 開発者ツール（3本）
+### 開発者ツール（4本）
 
 | アプリ | 内容 |
 | --- | --- |
 | [Log Detective](https://kurimob-cmd.github.io/LogDetective/) | 複数ログを1本の時間軸に統合して障害を追う。時刻補正・横断検索・ID関連付け・異常検出、データは端末の中だけ |
+| [HAR Analyzer](https://kurimob-cmd.github.io/HARAnalyzer/) | HARファイルを読み込んで、どのリクエストが遅いかWaterfallで一目。遅い順・大きい順Top5、curl生成、機密ヘッダーマスキング、データは端末の中だけ |
 | [Interceptlet](https://kurimob-cmd.github.io/Interceptlet/) | ブックマークレット型リクエスト・インターセプター。任意のページでフォーム送信／fetch／XHRを止めて書き換え。CORSの壁なし、記録のみ既定で通信量の多いサイトでも安全 |
 | [CurlLet](https://kurimob-cmd.github.io/CurlLet/) | ブックマークレット版curlクライアント。表示中のページの中でメソッド・URL・ヘッダ・ボディを指定して送信、curlコマンドの貼り付け解析と生成も。同一オリジンならCookie付きで自由 |
 
