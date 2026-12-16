@@ -4,7 +4,7 @@
 
 ブラウザだけで動く小さなアプリを作って、プロジェクト管理のやり方を書き直しています。
 
-## アプリ（全39本・全部無料・登録不要・ブラウザだけ）
+## アプリ（全40本・全部無料・登録不要・ブラウザだけ）
 
 ### 和シリーズ（13本・名前・日本文化）
 
@@ -53,7 +53,7 @@
 | [Interceptlet](https://kurimob-cmd.github.io/Interceptlet/) | ブックマークレット型リクエスト・インターセプター。任意のページでフォーム送信／fetch／XHRを止めて書き換え。CORSの壁なし、記録のみ既定で通信量の多いサイトでも安全 |
 | [CurlLet](https://kurimob-cmd.github.io/CurlLet/) | ブックマークレット版curlクライアント。表示中のページの中でメソッド・URL・ヘッダ・ボディを指定して送信、curlコマンドの貼り付け解析と生成も。同一オリジンならCookie付きで自由 |
 
-### 遊び・レトロ（11本）
+### 遊び・レトロ（12本）
 
 | アプリ | 内容 |
 | --- | --- |
@@ -68,6 +68,7 @@
 | [ONE STROKE JAPAN](https://kurimob-cmd.github.io/OneStrokeJapan/) | 今日の都道府県を記憶だけで一筆描き。一致率%で採点、デイリー挑戦とストリーク記録付き |
 | [SPEND A FORTUNE JP](https://kurimob-cmd.github.io/SpendAFortuneJP/) | 60秒で1兆円、使い切れる？おにぎり147円から城487億円、コンビニ全店買い占めまで。残金をゼロに近づける、レシートとデイリー挑戦付き |
 | [C SPIN](https://kurimob-cmd.github.io/C-SPIN/) | C字の中のボールを落とさないように回し続ける。穴の大きさと重力が予告付きで変わる、何回転生き残れる？ |
+| [VOCAL-TRACE](https://kurimob-cmd.github.io/VOCAL-TRACE/) | 自分の声の音程・ビブラート・音域をリアルタイム可視化。音域診断カードを画像でシェア、録音は端末の中だけ |
 
 ### 資格試験（1本）
 
