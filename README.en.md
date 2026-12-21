@@ -4,7 +4,7 @@
 
 I build small browser-only apps and write about project management.
 
-## Apps (40 total — all free, no sign-up, runs in your browser)
+## Apps (46 total — all free, no sign-up, runs in your browser)
 
 ### Japanese Series (13 — names & Japanese culture)
 
@@ -70,11 +70,17 @@ I build small browser-only apps and write about project management.
 | [C SPIN](https://kurimob-cmd.github.io/C-SPIN/) | Spin the C and keep the ball inside. The gap and gravity change with a warning — how many rotations can you survive? |
 | [VOCAL-TRACE](https://kurimob-cmd.github.io/VOCAL-TRACE/) | See your pitch, vibrato and vocal range in real time. Share your range card as an image — audio never leaves your device |
 
-### Exam Prep (1)
+### Exam Prep (7)
 
 | App | What it does |
 | --- | --- |
 | [KihonJohoQuiz](https://kurimob-cmd.github.io/KihonJohoQuiz/) | Practice for Japan's Fundamental Information Technology Engineer exam — 171 questions, calculator and forgetting-curve review included (in Japanese) |
+| [ITPassportQuiz](https://kurimob-cmd.github.io/ITPassportQuiz/) | IT Passport exam practice — 36 official past questions with explanations (in Japanese) |
+| [FPQuiz](https://kurimob-cmd.github.io/FPQuiz/) | FP Grade 3 & 2 exam practice — 38 questions with explanations (in Japanese) |
+| [DenkiKojiQuiz](https://kurimob-cmd.github.io/DenkiKojiQuiz/) | Second-class electrician exam practice — 36 questions, explanations and calculator (in Japanese) |
+| [KaigoFukushiQuiz](https://kurimob-cmd.github.io/KaigoFukushiQuiz/) | Certified care worker exam practice — 32 questions with explanations (in Japanese) |
+| [OyoJohoQuiz](https://kurimob-cmd.github.io/OyoJohoQuiz/) | Applied Information Technology Engineer morning exam — 47 questions with explanations (in Japanese) |
+| [SgQuiz](https://kurimob-cmd.github.io/SgQuiz/) | Information Security Management exam practice — 36 questions with explanations (in Japanese) |
 
 All data stays on your own device. Some apps are also playable on [itch.io](https://kurimob-cmd.itch.io/).
 
