@@ -74,13 +74,13 @@
 
 | アプリ | 内容 |
 | --- | --- |
-| [基本情報 過去問トレーニング](https://kurimob-cmd.github.io/KihonJohoQuiz/) | 科目A対策、全171問（IPA公開過去問51問＋オリジナル120問）。電卓付き・忘却曲線で復習・解説付き |
-| [ITパスポート 過去問クイズ](https://kurimob-cmd.github.io/ITPassportQuiz/) | IPA公開過去問36問。解説付き、登録不要 |
-| [FP3級・FP2級 過去問クイズ](https://kurimob-cmd.github.io/FPQuiz/) | 学科38問。解説付き、登録不要 |
-| [第二種電気工事士 過去問クイズ](https://kurimob-cmd.github.io/DenkiKojiQuiz/) | 学科36問。解説・電卓付き、登録不要 |
-| [介護福祉士 過去問クイズ](https://kurimob-cmd.github.io/KaigoFukushiQuiz/) | 第37回32問。解説付き、登録不要 |
-| [応用情報 午前 過去問クイズ](https://kurimob-cmd.github.io/OyoJohoQuiz/) | 午前47問。解説付き、登録不要 |
-| [情報セキュリティマネジメント 過去問クイズ](https://kurimob-cmd.github.io/SgQuiz/) | 36問。解説付き、登録不要 |
+| [基本情報 過去問トレーニング](https://kurimob-cmd.github.io/KihonJohoQuiz/) | 科目A対策、全250問。電卓付き・忘却曲線で復習・解説付き |
+| [ITパスポート 過去問クイズ](https://kurimob-cmd.github.io/ITPassportQuiz/) | IPA公開過去問397問。解説付き、登録不要 |
+| [FP3級・FP2級 過去問クイズ](https://kurimob-cmd.github.io/FPQuiz/) | 学科538問。解説付き、登録不要 |
+| [第二種電気工事士 過去問クイズ](https://kurimob-cmd.github.io/DenkiKojiQuiz/) | 学科196問。解説・電卓付き、登録不要 |
+| [介護福祉士 過去問クイズ](https://kurimob-cmd.github.io/KaigoFukushiQuiz/) | 第36〜38回372問。解説付き、登録不要 |
+| [応用情報 午前 過去問クイズ](https://kurimob-cmd.github.io/OyoJohoQuiz/) | 午前433問。解説付き、登録不要 |
+| [情報セキュリティマネジメント 過去問クイズ](https://kurimob-cmd.github.io/SgQuiz/) | 418問。解説付き、登録不要 |
 
 データは全部、自分の端末の中だけに保存されます。一部のアプリは [itch.io](https://kurimob-cmd.itch.io/) でも遊べます。
 

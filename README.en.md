@@ -74,13 +74,13 @@ I build small browser-only apps and write about project management.
 
 | App | What it does |
 | --- | --- |
-| [KihonJohoQuiz](https://kurimob-cmd.github.io/KihonJohoQuiz/) | Practice for Japan's Fundamental Information Technology Engineer exam — 171 questions, calculator and forgetting-curve review included (in Japanese) |
-| [ITPassportQuiz](https://kurimob-cmd.github.io/ITPassportQuiz/) | IT Passport exam practice — 36 official past questions with explanations (in Japanese) |
-| [FPQuiz](https://kurimob-cmd.github.io/FPQuiz/) | FP Grade 3 & 2 exam practice — 38 questions with explanations (in Japanese) |
-| [DenkiKojiQuiz](https://kurimob-cmd.github.io/DenkiKojiQuiz/) | Second-class electrician exam practice — 36 questions, explanations and calculator (in Japanese) |
-| [KaigoFukushiQuiz](https://kurimob-cmd.github.io/KaigoFukushiQuiz/) | Certified care worker exam practice — 32 questions with explanations (in Japanese) |
-| [OyoJohoQuiz](https://kurimob-cmd.github.io/OyoJohoQuiz/) | Applied Information Technology Engineer morning exam — 47 questions with explanations (in Japanese) |
-| [SgQuiz](https://kurimob-cmd.github.io/SgQuiz/) | Information Security Management exam practice — 36 questions with explanations (in Japanese) |
+| [KihonJohoQuiz](https://kurimob-cmd.github.io/KihonJohoQuiz/) | Practice for Japan's Fundamental Information Technology Engineer exam — 250 questions, calculator and forgetting-curve review included (in Japanese) |
+| [ITPassportQuiz](https://kurimob-cmd.github.io/ITPassportQuiz/) | IT Passport exam practice — 397 official past questions with explanations (in Japanese) |
+| [FPQuiz](https://kurimob-cmd.github.io/FPQuiz/) | FP Grade 3 & 2 exam practice — 538 questions with explanations (in Japanese) |
+| [DenkiKojiQuiz](https://kurimob-cmd.github.io/DenkiKojiQuiz/) | Second-class electrician exam practice — 196 questions, explanations and calculator (in Japanese) |
+| [KaigoFukushiQuiz](https://kurimob-cmd.github.io/KaigoFukushiQuiz/) | Certified care worker exam practice — 372 questions with explanations (in Japanese) |
+| [OyoJohoQuiz](https://kurimob-cmd.github.io/OyoJohoQuiz/) | Applied Information Technology Engineer morning exam — 433 questions with explanations (in Japanese) |
+| [SgQuiz](https://kurimob-cmd.github.io/SgQuiz/) | Information Security Management exam practice — 418 questions with explanations (in Japanese) |
 
 All data stays on your own device. Some apps are also playable on [itch.io](https://kurimob-cmd.itch.io/).
 
