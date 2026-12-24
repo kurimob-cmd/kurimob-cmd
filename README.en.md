@@ -4,7 +4,7 @@
 
 I build small browser-only apps and write about project management.
 
-## Apps (46 total — all free, no sign-up, runs in your browser)
+## Apps (47 total — all free, no sign-up, runs in your browser)
 
 ### Japanese Series (13 — names & Japanese culture)
 
@@ -34,7 +34,7 @@ I build small browser-only apps and write about project management.
 | [TimeTrial](https://kurimob-cmd.github.io/TimeTrial/) | Timer & records for commercial drill books |
 | [PocketPet](https://kurimob-cmd.github.io/PocketPet/) | Virtual pet raised from an egg. QR-code interaction & breeding; food is bought with stars earned in the drill apps |
 
-### Household Ledgers & Tools (5)
+### Household Ledgers & Tools (6)
 
 | App | What it does |
 | --- | --- |
@@ -43,6 +43,7 @@ I build small browser-only apps and write about project management.
 | [MedicalExpenseLedger](https://kurimob-cmd.github.io/MedicalExpenseLedger/) | Medical expense ledger for Japan's tax deduction |
 | [SubscLedger](https://kurimob-cmd.github.io/SubscLedger/) | Subscription inventory: monthly/yearly totals, unused-service warnings, cancellation savings |
 | [Cooking Process Timer](https://kurimob-cmd.github.io/Timer/) | Step-by-step cooking timer: high heat → low heat → steaming |
+| [Move-Out Cost Checker](https://kurimob-cmd.github.io/TaikyoHiyoChecker/) | Check Japanese rental move-out charges against the official restoration guideline, item by item (Japanese) |
 
 ### Developer Tools (4)
 
